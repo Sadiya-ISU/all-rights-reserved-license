@@ -1,61 +1,93 @@
 # All Rights Reserved Notice (ARR)
 
-**Version 1.0 | December 2026**
+**Version 1.0 — December 2026**
 
 **Identifier: LicenseRef-ARR-1.0**
 
 ## 1. Definitions
 
-"Work" means any material expressly designated as being subject to this notice.
+**Work:** Any material expressly designated by its lawful Rights Holder as being subject to this Notice.
 
-"Rights Holder" means the individual, organization, or legal entity lawfully holding the applicable intellectual property rights in the Work.
+**Rights Holder:** Any individual, organization, or legal entity lawfully holding or authorized to administer the relevant intellectual property rights in the Work.
+
+**Notice:** The All Rights Reserved Notice (ARR), Version 1.0.
 
 ## 2. Reservation of Rights
 
 All applicable intellectual property rights in the Work are reserved by their respective lawful Rights Holders.
 
-No express or implied license is granted except as separately authorized by the relevant Rights Holder or permitted by applicable law.
+Except as expressly authorized by the relevant Rights Holder, granted under a separate applicable agreement, or permitted by law, no license or permission is granted, whether express or implied, under this Notice.
 
-## 3. Restrictions on Reuse
+## 3. Restrictions on Unauthorized Use
 
-Without prior written authorization from the relevant Rights Holder, no person or entity is authorized to:
+To the extent that authorization is required under applicable law, no person or entity may, without prior written permission from the relevant Rights Holder:
 
-- Copy, reproduce, or duplicate protected portions of the Work.
-- Modify, adapt, translate, or create derivative works.
-- Redistribute, republish, sublicense, or sell the Work.
-- Commercially exploit protected portions of the Work.
-- Incorporate protected material into other publications, software, products, or services.
-- Reproduce or otherwise use protected material for artificial intelligence or machine learning training.
-- Unlawfully remove or alter copyright or ownership notices.
+a. Reproduce, copy, or duplicate protected portions of the Work, in whole or in part.
 
-These restrictions apply to personal, academic, educational, research, governmental, nonprofit, and commercial activities, to the extent permitted by applicable law.
+b. Modify, adapt, translate, transform, or prepare derivative works based on protected portions of the Work.
 
-## 4. Public Availability
+c. Distribute, redistribute, republish, sublicense, sell, rent, or otherwise disseminate unauthorized copies of the Work.
 
-Public availability, access, or possession of the Work does not independently constitute permission for its reuse.
+d. Publicly display, perform, communicate, or make protected portions of the Work available without authorization.
+
+e. Incorporate protected portions of the Work into other publications, software, databases, products, or services.
+
+f. Reproduce or otherwise process protected portions of the Work for artificial intelligence, machine learning, model training, fine-tuning, or automated data extraction where such activities require authorization under applicable law.
+
+g. Unlawfully remove, alter, or conceal copyright notices, authorship information, or rights management information.
+
+These reservations apply irrespective of whether the activity is undertaken for personal, academic, educational, research, governmental, nonprofit, or commercial purposes.
+
+## 4. Public Availability and Access
+
+Public availability, accessibility, possession, or lawful acquisition of the Work does not, by itself, constitute a grant of unrestricted reuse rights.
+
+This Notice does not override permissions validly granted under applicable platform terms, deposit agreements, publishing agreements, or other binding arrangements.
 
 ## 5. Intellectual Property Rights
 
-This notice does not grant patent, trademark, copyright, or other intellectual property licenses.
+No copyright, patent, trademark, database right, or other intellectual property license is granted under this Notice.
 
-## 6. Separate Permissions
+Nothing in this Notice creates intellectual property rights beyond those recognized under applicable law.
 
-The Rights Holder may grant separate permissions, licenses, publishing rights, or contractual authorizations at their discretion.
+Ideas, facts, discoveries, principles, methods, systems, and other unprotected subject matter remain subject to their respective legal status.
 
-## 7. Statutory Exceptions
+## 6. Third-Party Rights
 
-Nothing in this notice restricts activities permitted by applicable law, overrides previously granted rights, or limits rights that cannot lawfully be restricted.
+This Notice applies only to rights lawfully held or administered by the relevant Rights Holder.
 
-## 8. Disclaimer
+Third-party materials incorporated into or distributed alongside the Work remain subject to their respective ownership, licenses, permissions, and legal protections.
 
-The Work is provided without warranties of any kind, to the extent permitted by applicable law.
+## 7. Separate Permissions and Agreements
 
-## 9. Adoption of This Notice
+The Rights Holder retains the right, subject to existing legal and contractual obligations, to grant separate permissions, licenses, publishing rights, or other authorizations.
 
-Anyone may adopt, reproduce, distribute, or adapt the text of this notice without charge or attribution.
+The application of this Notice does not prevent the Rights Holder from subsequently entering into publishing, licensing, distribution, or other lawful agreements.
 
-Permission to reproduce this notice does not constitute permission to reproduce any Work to which it is applied.
+## 8. Statutory Exceptions and Limitations
 
-Adoption of this notice does not transfer ownership of the Work to the creator or maintainer of this notice.
+Nothing in this Notice shall be interpreted as restricting fair use, fair dealing, lawful quotation, public-domain material, statutory exceptions, limitations, or other activities permitted under applicable law.
 
-All rights in the associated Work not expressly granted are reserved.
+This Notice does not revoke rights previously and validly granted.
+
+## 9. Applicable Law and Severability
+
+This Notice shall operate subject to the applicable laws of the relevant jurisdiction.
+
+If any provision is found invalid or unenforceable, the remaining provisions shall continue to apply to the extent permitted by law.
+
+## 10. Disclaimer
+
+Unless otherwise required by applicable law or expressly agreed in writing, the Work is provided without warranties of any kind, express or implied.
+
+## 11. Permission to Adopt This Notice
+
+Permission is granted to anyone to reproduce, distribute, adapt, and apply the text of this Notice without charge or attribution.
+
+This permission applies exclusively to the Notice itself and does not extend to any Work designated as being subject to it.
+
+Adoption of this Notice does not transfer ownership of any Work to the creator, publisher, or maintainer of the Notice.
+
+Modified versions should be clearly identified as modified and should not be represented as the unmodified ARR Version 1.0.
+
+**All rights in the associated Work not expressly granted are reserved.**
